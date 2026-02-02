@@ -1,0 +1,8 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+
+.ocr_cache/
+.ocr_cache_final/
+.ocr_cache_verified/
